@@ -1,0 +1,23 @@
+*{
+    margin:0;
+    padding:0;
+}
+.container{
+    box-sizing: border-box;
+    height:80vh;
+    background-image:url("/assets/netflix.jpg") ;
+    background-size: cover;
+   
+}
+.box{
+    height:80vh;
+    opacity:0.5;
+    background-color: black;
+}
+.nav-box{
+    height: 120px;
+    width:80vw;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+}
